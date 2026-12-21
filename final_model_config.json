@@ -1,0 +1,24 @@
+{
+    "architecture": "ConvNeXt-Tiny",
+    "experiment": "convnext_tiny_224_seed7_finetuned",
+    "seed": 7,
+    "image_size": [
+        224,
+        224
+    ],
+    "batch_size": 32,
+    "class_names": [
+        "Brown Spot",
+        "Healthy",
+        "Hispa",
+        "Leaf Blast"
+    ],
+    "best_epoch": 21,
+    "validation_accuracy": 0.8813056349754333,
+    "model_path": "/content/drive/MyDrive/RiceNet/Models/Advanced/Checkpoints/convnext_tiny_224_seed7_finetuned/epoch_021.keras",
+    "model_sha256": "57d77534f640696fd2654fe17556ca31cfdf5b53d5658a4a9a8016051233e1a6",
+    "split_sha256": "5854c4241576a50d6bc4ba86a88eb4d77d80baa0c73e8ce4329a4a51eba02cfe",
+    "class_weighting": false,
+    "tta": false,
+    "ensemble": false
+}

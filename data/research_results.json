@@ -1,0 +1,597 @@
+{
+  "notebook": "RiceNet_02_Advanced_Optimization.ipynb",
+  "dataset": {
+    "source_cell": 2,
+    "audit_cell": 43,
+    "classes": [
+      {
+        "label": "Brown Spot",
+        "train": 418,
+        "validation": 52,
+        "test": 53,
+        "total": 523
+      },
+      {
+        "label": "Healthy",
+        "train": 1184,
+        "validation": 151,
+        "test": 153,
+        "total": 1488
+      },
+      {
+        "label": "Hispa",
+        "train": 454,
+        "validation": 57,
+        "test": 54,
+        "total": 565
+      },
+      {
+        "label": "Leaf Blast",
+        "train": 623,
+        "validation": 77,
+        "test": 79,
+        "total": 779
+      }
+    ]
+  },
+  "model": {
+    "experiment": "convnext_tiny_224_seed7_finetuned",
+    "architecture": "ConvNeXt-Tiny",
+    "image_size": [
+      224,
+      224
+    ],
+    "seed": 7,
+    "batch_size": 32,
+    "best_epoch": 21,
+    "validation_accuracy": 0.8813056349754333,
+    "class_weighting": false,
+    "tta": false,
+    "ensemble": false,
+    "parameters": 27823204,
+    "checkpoint_cell": 42,
+    "parameters_cell": 44,
+    "architecture_cells": [
+      8,
+      37,
+      47
+    ]
+  },
+  "training": [
+    {
+      "stage": "Frozen backbone",
+      "source_cell": 38,
+      "history": [
+        {
+          "epoch": 1,
+          "accuracy": 0.4856,
+          "loss": 1.1851,
+          "val_accuracy": 0.5608,
+          "val_loss": 1.0813
+        },
+        {
+          "epoch": 2,
+          "accuracy": 0.5849,
+          "loss": 1.0305,
+          "val_accuracy": 0.5549,
+          "val_loss": 1.0272
+        },
+        {
+          "epoch": 3,
+          "accuracy": 0.6114,
+          "loss": 0.9749,
+          "val_accuracy": 0.5964,
+          "val_loss": 0.9706
+        },
+        {
+          "epoch": 4,
+          "accuracy": 0.6305,
+          "loss": 0.9376,
+          "val_accuracy": 0.5994,
+          "val_loss": 0.9499
+        },
+        {
+          "epoch": 5,
+          "accuracy": 0.6357,
+          "loss": 0.9115,
+          "val_accuracy": 0.6291,
+          "val_loss": 0.9134
+        }
+      ]
+    },
+    {
+      "stage": "Full fine-tuning",
+      "source_cell": 40,
+      "history": [
+        {
+          "epoch": 1,
+          "accuracy": 0.695409,
+          "loss": 0.784229,
+          "val_accuracy": 0.768546,
+          "val_loss": 0.708847
+        },
+        {
+          "epoch": 2,
+          "accuracy": 0.786114,
+          "loss": 0.575154,
+          "val_accuracy": 0.762611,
+          "val_loss": 0.628692
+        },
+        {
+          "epoch": 3,
+          "accuracy": 0.817096,
+          "loss": 0.498383,
+          "val_accuracy": 0.79822,
+          "val_loss": 0.550867
+        },
+        {
+          "epoch": 4,
+          "accuracy": 0.846211,
+          "loss": 0.429778,
+          "val_accuracy": 0.821958,
+          "val_loss": 0.534814
+        },
+        {
+          "epoch": 5,
+          "accuracy": 0.852557,
+          "loss": 0.395729,
+          "val_accuracy": 0.804154,
+          "val_loss": 0.565209
+        },
+        {
+          "epoch": 6,
+          "accuracy": 0.868234,
+          "loss": 0.35701,
+          "val_accuracy": 0.807122,
+          "val_loss": 0.54097
+        },
+        {
+          "epoch": 7,
+          "accuracy": 0.885778,
+          "loss": 0.307611,
+          "val_accuracy": 0.807122,
+          "val_loss": 0.565773
+        },
+        {
+          "epoch": 8,
+          "accuracy": 0.900336,
+          "loss": 0.281665,
+          "val_accuracy": 0.813056,
+          "val_loss": 0.528662
+        },
+        {
+          "epoch": 9,
+          "accuracy": 0.906682,
+          "loss": 0.263308,
+          "val_accuracy": 0.830861,
+          "val_loss": 0.543404
+        },
+        {
+          "epoch": 10,
+          "accuracy": 0.924599,
+          "loss": 0.220282,
+          "val_accuracy": 0.804154,
+          "val_loss": 0.590248
+        },
+        {
+          "epoch": 11,
+          "accuracy": 0.916013,
+          "loss": 0.223363,
+          "val_accuracy": 0.84273,
+          "val_loss": 0.527502
+        },
+        {
+          "epoch": 12,
+          "accuracy": 0.930944,
+          "loss": 0.199827,
+          "val_accuracy": 0.830861,
+          "val_loss": 0.495155
+        },
+        {
+          "epoch": 13,
+          "accuracy": 0.93617,
+          "loss": 0.189057,
+          "val_accuracy": 0.827893,
+          "val_loss": 0.495923
+        },
+        {
+          "epoch": 14,
+          "accuracy": 0.943636,
+          "loss": 0.159419,
+          "val_accuracy": 0.836795,
+          "val_loss": 0.531817
+        },
+        {
+          "epoch": 15,
+          "accuracy": 0.949981,
+          "loss": 0.144627,
+          "val_accuracy": 0.836795,
+          "val_loss": 0.534992
+        },
+        {
+          "epoch": 16,
+          "accuracy": 0.963792,
+          "loss": 0.113729,
+          "val_accuracy": 0.839763,
+          "val_loss": 0.54016
+        },
+        {
+          "epoch": 17,
+          "accuracy": 0.950355,
+          "loss": 0.136359,
+          "val_accuracy": 0.827893,
+          "val_loss": 0.538826
+        },
+        {
+          "epoch": 18,
+          "accuracy": 0.96006,
+          "loss": 0.119965,
+          "val_accuracy": 0.860534,
+          "val_loss": 0.506803
+        },
+        {
+          "epoch": 19,
+          "accuracy": 0.967898,
+          "loss": 0.099033,
+          "val_accuracy": 0.854599,
+          "val_loss": 0.519905
+        },
+        {
+          "epoch": 20,
+          "accuracy": 0.961926,
+          "loss": 0.106704,
+          "val_accuracy": 0.818991,
+          "val_loss": 0.609546
+        },
+        {
+          "epoch": 21,
+          "accuracy": 0.972378,
+          "loss": 0.085987,
+          "val_accuracy": 0.881306,
+          "val_loss": 0.529096
+        },
+        {
+          "epoch": 22,
+          "accuracy": 0.976857,
+          "loss": 0.074464,
+          "val_accuracy": 0.863501,
+          "val_loss": 0.492101
+        },
+        {
+          "epoch": 23,
+          "accuracy": 0.980217,
+          "loss": 0.060698,
+          "val_accuracy": 0.845697,
+          "val_loss": 0.622206
+        },
+        {
+          "epoch": 24,
+          "accuracy": 0.978723,
+          "loss": 0.062862,
+          "val_accuracy": 0.875371,
+          "val_loss": 0.55569
+        },
+        {
+          "epoch": 25,
+          "accuracy": 0.974617,
+          "loss": 0.069625,
+          "val_accuracy": 0.857567,
+          "val_loss": 0.579388
+        },
+        {
+          "epoch": 26,
+          "accuracy": 0.977604,
+          "loss": 0.066143,
+          "val_accuracy": 0.818991,
+          "val_loss": 0.595346
+        },
+        {
+          "epoch": 27,
+          "accuracy": 0.980963,
+          "loss": 0.054537,
+          "val_accuracy": 0.84273,
+          "val_loss": 0.626114
+        },
+        {
+          "epoch": 28,
+          "accuracy": 0.983949,
+          "loss": 0.050672,
+          "val_accuracy": 0.857567,
+          "val_loss": 0.531545
+        }
+      ]
+    }
+  ],
+  "test": {
+    "accuracy": 0.8672566371681416,
+    "correct": 294,
+    "total": 339,
+    "loss": 0.5108,
+    "source_cell": 45,
+    "matrix_cell": 46,
+    "matrix": [
+      [
+        48,
+        2,
+        0,
+        3
+      ],
+      [
+        2,
+        138,
+        9,
+        4
+      ],
+      [
+        1,
+        10,
+        40,
+        3
+      ],
+      [
+        1,
+        5,
+        5,
+        68
+      ]
+    ],
+    "report": [
+      {
+        "label": "Brown Spot",
+        "precision": 0.9230769230769231,
+        "recall": 0.9056603773584906,
+        "f1": 0.9142857142857143,
+        "support": 53
+      },
+      {
+        "label": "Healthy",
+        "precision": 0.8903225806451613,
+        "recall": 0.9019607843137255,
+        "f1": 0.8961038961038961,
+        "support": 153
+      },
+      {
+        "label": "Hispa",
+        "precision": 0.7407407407407407,
+        "recall": 0.7407407407407407,
+        "f1": 0.7407407407407407,
+        "support": 54
+      },
+      {
+        "label": "Leaf Blast",
+        "precision": 0.8717948717948718,
+        "recall": 0.8607594936708861,
+        "f1": 0.8662420382165605,
+        "support": 79
+      },
+      {
+        "label": "Macro average",
+        "support": 339,
+        "precision": 0.8564837790644242,
+        "recall": 0.8522803490209607,
+        "f1": 0.8543430973367279
+      },
+      {
+        "label": "Weighted average",
+        "support": 339,
+        "precision": 0.8672986036388834,
+        "recall": 0.8672566371681416,
+        "f1": 0.8672394099709357
+      }
+    ]
+  },
+  "experiments": [
+    {
+      "name": "ConvNeXt-Tiny | frozen",
+      "category": "Training run",
+      "size": 224,
+      "batch": 32,
+      "seed": 42,
+      "source": 10,
+      "best_epoch": 5,
+      "epochs_completed": 5,
+      "epoch_limit": 5,
+      "patience": null,
+      "learning_rate": 0.001,
+      "train_accuracy": 0.635685,
+      "validation_accuracy": 61.72,
+      "macro_f1": 51.45,
+      "macro_f1_source": 21,
+      "selected": false,
+      "detail": "Train the four-class head with an ImageNet backbone held frozen."
+    },
+    {
+      "name": "ConvNeXt-Tiny | fine-tuned",
+      "category": "Training run",
+      "size": 224,
+      "batch": 32,
+      "seed": 42,
+      "source": 14,
+      "best_epoch": 8,
+      "epochs_completed": 15,
+      "epoch_limit": 30,
+      "patience": 7,
+      "learning_rate": 0.0001,
+      "train_accuracy": 0.905189,
+      "validation_accuracy": 86.35,
+      "macro_f1": 84.94,
+      "macro_f1_source": 21,
+      "selected": false,
+      "detail": "Start from the best frozen checkpoint and unfreeze the entire backbone."
+    },
+    {
+      "name": "ConvNeXt-Tiny | class-weighted",
+      "category": "Training run",
+      "size": 224,
+      "batch": 32,
+      "seed": 42,
+      "source": 19,
+      "best_epoch": 11,
+      "epochs_completed": 18,
+      "epoch_limit": 30,
+      "patience": 7,
+      "learning_rate": 0.0001,
+      "train_accuracy": 0.908175,
+      "validation_accuracy": 83.09,
+      "macro_f1": 81.71,
+      "macro_f1_source": 21,
+      "selected": false,
+      "detail": "Use balanced class weights calculated from the training labels in the full fine-tuning setup."
+    },
+    {
+      "name": "ConvNeXt-Tiny | progressive 320 px",
+      "category": "Training run",
+      "size": 320,
+      "batch": 16,
+      "seed": 42,
+      "source": 24,
+      "best_epoch": 5,
+      "epochs_completed": 10,
+      "epoch_limit": 15,
+      "patience": 5,
+      "learning_rate": 2e-05,
+      "train_accuracy": 0.94065,
+      "validation_accuracy": 86.65,
+      "macro_f1": 85.4,
+      "macro_f1_source": 26,
+      "selected": false,
+      "detail": "Transfer backbone and head weights from the best unweighted 224 px run to the 320 px model, then fine-tune."
+    },
+    {
+      "name": "DenseNet121 | frozen",
+      "category": "Training run",
+      "size": 224,
+      "batch": 32,
+      "seed": 42,
+      "source": 32,
+      "best_epoch": 5,
+      "epochs_completed": 5,
+      "epoch_limit": 5,
+      "patience": null,
+      "learning_rate": 0.001,
+      "train_accuracy": 0.6491,
+      "validation_accuracy": 67.06,
+      "macro_f1": null,
+      "macro_f1_source": null,
+      "selected": false,
+      "detail": "Freeze the ImageNet backbone. Use 1/255 rescaling and channel-wise ImageNet normalization."
+    },
+    {
+      "name": "DenseNet121 | fine-tuned",
+      "category": "Training run",
+      "size": 224,
+      "batch": 32,
+      "seed": 42,
+      "source": 34,
+      "best_epoch": 6,
+      "epochs_completed": 11,
+      "epoch_limit": 20,
+      "patience": 5,
+      "learning_rate": 0.0001,
+      "train_accuracy": 0.803285,
+      "validation_accuracy": 81.31,
+      "macro_f1": 77.81,
+      "macro_f1_source": 35,
+      "selected": false,
+      "detail": "Unfreeze the backbone with Batch Normalization layers kept frozen."
+    },
+    {
+      "name": "ConvNeXt-Tiny | seed 7 frozen",
+      "category": "Training run",
+      "size": 224,
+      "batch": 32,
+      "seed": 7,
+      "source": 38,
+      "best_epoch": 5,
+      "epochs_completed": 5,
+      "epoch_limit": 5,
+      "patience": null,
+      "learning_rate": 0.001,
+      "train_accuracy": 0.6357,
+      "validation_accuracy": 62.91,
+      "macro_f1": null,
+      "macro_f1_source": null,
+      "selected": false,
+      "detail": "Repeat the frozen-head stage with seed 7 and independently shuffled training indices."
+    },
+    {
+      "name": "ConvNeXt-Tiny | seed 7 fine-tuned",
+      "category": "Training run",
+      "size": 224,
+      "batch": 32,
+      "seed": 7,
+      "source": 40,
+      "best_epoch": 21,
+      "epochs_completed": 28,
+      "epoch_limit": 30,
+      "patience": 7,
+      "learning_rate": 0.0001,
+      "train_accuracy": 0.972378,
+      "validation_accuracy": 88.13,
+      "macro_f1": 87.02,
+      "macro_f1_source": 41,
+      "selected": true,
+      "detail": "Fine-tune the entire backbone from the independent frozen checkpoint. Select the checkpoint by validation accuracy."
+    },
+    {
+      "name": "224 px TTA",
+      "category": "TTA",
+      "validation_accuracy": 85.16,
+      "macro_f1": 83.17,
+      "source": 29,
+      "detail": "Average predictions from the original, horizontal, vertical, and both-axis views at 224 px."
+    },
+    {
+      "name": "320 px TTA",
+      "category": "TTA",
+      "validation_accuracy": 85.46,
+      "macro_f1": 84.13,
+      "source": 29,
+      "detail": "Average the same four views at 320 px."
+    },
+    {
+      "name": "224 + 320 px ensemble",
+      "category": "Ensemble",
+      "validation_accuracy": 86.05,
+      "macro_f1": 84.82,
+      "source": 29,
+      "detail": "Equally average the original-view predictions of the two ConvNeXt checkpoints."
+    },
+    {
+      "name": "224 + 320 px ensemble with TTA",
+      "category": "Ensemble",
+      "validation_accuracy": 86.35,
+      "macro_f1": 84.94,
+      "source": 29,
+      "detail": "Equally average augmented predictions of the two ConvNeXt checkpoints."
+    },
+    {
+      "name": "ConvNeXt + DenseNet hybrid",
+      "category": "Ensemble",
+      "validation_accuracy": 84.27,
+      "macro_f1": 81.91,
+      "source": 35,
+      "detail": "Equally average ConvNeXt 320 px and fine-tuned DenseNet121 predictions."
+    },
+    {
+      "name": "75:25 weighted ensemble",
+      "category": "Ensemble",
+      "validation_accuracy": 86.35,
+      "macro_f1": 85.17,
+      "source": 36,
+      "detail": "Combine 75% ConvNeXt 320 px and 25% class-weighted ConvNeXt predictions."
+    },
+    {
+      "name": "Multi-seed ensemble",
+      "category": "Ensemble",
+      "validation_accuracy": 87.54,
+      "macro_f1": 86.52,
+      "source": 41,
+      "detail": "Equally average ConvNeXt 320 px (seed 42) and ConvNeXt 224 px (seed 7) predictions."
+    }
+  ],
+  "gradcam": {
+    "source_cell": 48,
+    "method_cell": 47
+  }
+}
